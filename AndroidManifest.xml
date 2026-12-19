@@ -1,0 +1,3 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="dev.surfacephp.plugins.geofencing">
+    <application><receiver android:name=".Geofencing$Receiver" android:exported="false"/></application>
+</manifest>

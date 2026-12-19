@@ -1,0 +1,37 @@
+{
+    "name": "surfacephp/geofencing",
+    "description": "Android background enter and exit events via Google Play Services",
+    "license": "MIT",
+    "require": {
+        "php": "^8.4",
+        "surfacephp/surface": ">=0.5.0 <2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Surface\\Geofencing\\": "src/"
+        }
+    },
+    "extra": {
+        "surfacephp": {
+            "plugin": "geofencing",
+            "android": {
+                "class": "dev.surfacephp.plugins.geofencing.Geofencing",
+                "sources": "android",
+                "permissions": [
+                    "android.permission.ACCESS_FINE_LOCATION",
+                    "android.permission.ACCESS_COARSE_LOCATION",
+                    "android.permission.ACCESS_BACKGROUND_LOCATION"
+                ],
+                "maven": [
+                    "com.google.android.gms:play-services-location:21.3.0"
+                ],
+                "libraries": [
+                    "geofencing.aar"
+                ]
+            }
+        }
+    },
+    "scripts": {
+        "test": "@php tests/contract.php"
+    }
+}
