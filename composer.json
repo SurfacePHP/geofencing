@@ -1,6 +1,6 @@
 {
     "name": "surfacephp/geofencing",
-    "description": "Android background enter and exit events via Google Play Services",
+    "description": "Region entry and exit events via Google Play Services and Core Location",
     "license": "MIT",
     "require": {
         "php": "^8.4",
@@ -14,6 +14,13 @@
     "extra": {
         "surfacephp": {
             "plugin": "geofencing",
+            "ios": {
+                "frameworks": ["CoreLocation"],
+                "infoPlist": {
+                    "NSLocationWhenInUseUsageDescription": "Use your location to monitor regions you select.",
+                    "NSLocationAlwaysAndWhenInUseUsageDescription": "Detect entry and exit from your selected regions even when the app is closed."
+                }
+            },
             "android": {
                 "class": "dev.surfacephp.plugins.geofencing.Geofencing",
                 "sources": "android",
