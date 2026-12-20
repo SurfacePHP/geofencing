@@ -1,6 +1,7 @@
 {
     "name": "surfacephp/geofencing",
     "description": "Region entry and exit events via Google Play Services and Core Location",
+    "type": "library",
     "license": "MIT",
     "require": {
         "php": "^8.4",

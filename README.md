@@ -1,7 +1,18 @@
-# Geofencing
+<p align="center">
+  <a href="https://github.com/SurfacePHP/surface"><img src="docs/banner.svg" alt="SurfacePHP Geofencing" width="100%"></a>
+</p>
 
-Android and iOS region entry and exit events. Private development package, `composer require surfacephp/geofencing:dev-main`
-after registering this repository as a Composer VCS source. Rebuild the native app.
+<p align="center"><strong>Region entry and exit events via Google Play Services and Core Location</strong></p>
+
+<p align="center">
+  <a href="https://packagist.org/packages/surfacephp/geofencing"><img alt="Packagist downloads" src="https://img.shields.io/packagist/dt/surfacephp/geofencing?style=flat-square&amp;logo=packagist"></a>
+</p>
+
+<p align="center"><a href="LICENSE">MIT</a> · <a href="https://opencollective.com/surfacephp">Sponsor SurfacePHP</a></p>
+
+Android and iOS region entry and exit events.
+
+Install with `composer require surfacephp/geofencing`. Rebuild the native app.
 
 ```php
 use Surface\Geofencing\Geofencing;
