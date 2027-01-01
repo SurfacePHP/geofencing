@@ -15,6 +15,7 @@
     "extra": {
         "surfacephp": {
             "plugin": "geofencing",
+            "desktopPlatforms": [],
             "ios": {
                 "frameworks": ["CoreLocation"],
                 "infoPlist": {
